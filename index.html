@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Box</title>
+    <link rel="stylesheet" href="style.css">    
+   
+    
+</head>
+<body>
+    <header>
+       
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+
+    <button class="btn-login">Login</button>
+
+    <div class="overlay" onclick="closeModal()"></div>
+    <div class="loginform">
+        <span>&times;</span>
+        <form action="">
+            <div>
+            <label for="">Username</label>
+            <input type="text" name="username" id="username"placeholder="Enter your username"
+            required>
+                </div>
+            <div>
+            <label for="">Password</label>
+            <input type="password" name="password" id="password"placeholder="Enter your password"
+            required>
+            <button onclick="showSecondModal()">Login</button>
+                </div>
+        </form>
+    </div>
+    <div class="second-overlay"></div>
+    <div class="second-popup">
+        <span>&times;</span>
+        <form action="">
+            <div>
+            <label for="">Username</label>
+            <input type="text" name="username" id="username"placeholder="Enter your username"
+            required>
+                </div>
+            <div>
+            <label for="">Password</label>
+            <input type="password" name="password" id="password"placeholder="Enter your password"
+            required>
+            <button onclick="showthirdModal()">Login</button>
+                </div>
+        </form>
+    </div>
+    <div class="third-overlay"></div>
+    <div class="third-popup">
+        <span>&times;</span>
+        <form action="">
+            <div>
+            <label for="">Username</label>
+            <input type="text" name="username" id="username"placeholder="Enter your username"
+            required>
+                </div>
+            <div>
+            <label for="">Password</label>
+            <input type="password" name="password" id="password"placeholder="Enter your password"
+            required>
+            <button onclick="showForthModal()">Login</button>
+                </div>
+        </form>
+    </div>
+    <div class="forth-overlay"></div>
+    <div class="forth-popup">
+        <span>&times;</span>
+        <form action="">
+            <div>
+            <label for="">Username</label>
+            <input type="text" name="username" id="username"placeholder="Enter your username"
+            required>
+                </div>
+            <div>
+            <label for="">Password</label>
+            <input type="password" name="password" id="password"placeholder="Enter your password"
+            required>
+            <button onclick="showForthModal()">Login</button>
+                </div>
+        </form>
+    </div>
+    <div class="five-overlay"></div>
+    <div class="five-popup">
+        <span>&times;</span>
+        <form action="">
+            <div>
+            <label for="">Username</label>
+            <input type="text" name="username" id="username"placeholder="Enter your username"
+            required>
+                </div>
+            <div>
+            <label for="">Password</label>
+            <input type="password" name="password" id="password"placeholder="Enter your password"
+            required>
+            <button onclick="showFiveModal()">Login</button>
+                </div>
+        </form>
+    </div>
+    <div class="six-overlay"></div>
+    <div class="six-popup">
+        <span>&times;</span>
+        <form action="">
+            <div>
+            <label for="">Username</label>
+            <input type="text" name="username" id="username"placeholder="Enter your username"
+            required>
+                </div>
+            <div>
+            <label for="">Password</label>
+            <input type="password" name="password" id="password"placeholder="Enter your password"
+            required>
+            <button onclick="showSixModal()">Login</button>
+                </div>
+        </form>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4 Boxes Centered</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;   /* horizontally center */
+      align-items: center;       /* vertically center */
+      height: 100vh;             /* full screen height */
+      background: #f2f2f2;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;           /* next line me aane ke liye */
+      width: 300px;              /* total width of 2 boxes */
+      justify-content: center;   /* center horizontally */
+    }
+
+    .box {
+      width: 150px;
+      height: 150px;
+    }
+
+    .box1 { background: red; }
+    .box2 { background: blue; }
+    .box3 { background: green; }
+    .box4 { background: orange; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+  </div>
+</body>
+</html>
+ 
